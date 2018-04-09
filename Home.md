@@ -15,5 +15,7 @@
 ![Монетка](https://pp.userapi.com/c834402/v834402564/e4aa6/qFjB8Pwow6E.jpg)
 ![Диалог](https://pp.userapi.com/c834402/v834402564/e4ab0/S5Imstp7oqg.jpg)
 ![Диалог](https://pp.userapi.com/c834402/v834402564/e4ab9/jnAgmNK3Av4.jpg)
+![Ассоциации](https://pp.userapi.com/c834402/v834402785/de89f/hP8KtLUrTac.jpg)
+
 
 _P.s. Лабораторная работа_
